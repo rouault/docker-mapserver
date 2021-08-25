@@ -11,9 +11,9 @@ fi
 BRANCH=$1
 TAG_PREFIX=`echo $BRANCH | sed -e 's/branch-/rel-/'`
 
-git fetch --tags
-LAST_RELEASE=`git log --format=%H --tags=$TAG_PREFIX* --no-walk | head -1`
-git checkout --detach $LAST_RELEASE
+#git fetch --tags
+#LAST_RELEASE=`git log --format=%H --tags=$TAG_PREFIX* --no-walk | head -1`
+#git checkout --detach $LAST_RELEASE
 
 echo
 echo "Will build: -----------------------------------------"
